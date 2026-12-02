@@ -2,7 +2,7 @@
 site_name = "TestQtOcrWidget"
 site_url = "https://richelbilderbeek.github.io/TestQtOcrWidget/"
 repo_url = "https://github.com/richelbilderbeek/TestQtOcrWidget"
-edit_uri = "blob/master/docs/"
+edit_uri = "blob/main/docs/"
 
 nav = [
   { "Start" = "README.md"},
